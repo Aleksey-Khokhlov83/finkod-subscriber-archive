@@ -1,0 +1,8 @@
+{
+  "schema": "finkod-public-subscriber-observation/v1",
+  "source": "Telegram",
+  "date": "2026-12-01",
+  "captured_at": "2026-11-30T21:14:09+00:00",
+  "channel_url": "https://t.me/finkod_vtb",
+  "subscribers": 63760
+}
