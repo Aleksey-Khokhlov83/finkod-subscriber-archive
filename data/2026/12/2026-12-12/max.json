@@ -1,0 +1,8 @@
+{
+  "schema": "finkod-public-subscriber-observation/v1",
+  "source": "MAX",
+  "date": "2026-12-12",
+  "captured_at": "2026-12-12T01:24:37+00:00",
+  "channel_url": "https://max.ru/channel_finkod_vtb",
+  "subscribers": 8417
+}
